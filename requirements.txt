@@ -1,0 +1,14 @@
+# Direct dependencies verified on Windows x64, Python 3.14.0, RTX 5060.
+# Fetch the CUDA wheel from the official PyTorch index as shown in README.md.
+accelerate==1.16.0
+bitsandbytes==0.50.2
+bm25s==0.3.16
+faiss-cpu==1.16.1
+langchain-text-splitters==1.2.0
+langgraph==1.2.25
+numpy==2.5.5
+pydantic==2.14.4
+pytest==9.2.0
+sentence-transformers==6.3.0
+torch==2.14.1+cu130
+transformers==5.26.0
