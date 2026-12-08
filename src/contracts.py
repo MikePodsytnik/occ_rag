@@ -158,7 +158,9 @@ class TraceEvent:
     tool: str
     latency_ms: float
     result_count: int
-    status: Literal["OK", "TOOL_ERROR"]
+    status: Literal["OK"] | ErrorStatus | AnswerStatus
+    operations: tuple[str, ...] = ()
+    prompt_tokens: int = 0
 
 
 @dataclass(frozen=True)
@@ -172,3 +174,7 @@ class Response:
     tool_calls: int
     structured: StructuredResult | None = None
     error: str | None = None
+    latency_ms: float = 0
+    planner_calls: int = 0
+    generator_calls: int = 0
+    stop_reason: str = ""

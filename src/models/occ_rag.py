@@ -9,6 +9,8 @@ from src.security.validation import FormatError, resolve_sources, validate_answe
 
 
 class Generator(Protocol):
+    def select(self, question: str, hits: tuple[Hit, ...]) -> ContextSelection: ...
+
     def generate(self, question: str, context: tuple[Hit, ...]) -> str:
         """Return raw model output for the original question and ordered documents."""
         ...

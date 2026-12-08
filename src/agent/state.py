@@ -7,6 +7,10 @@ from src.contracts import (
 
 class AgentState(TypedDict):
     request_id: str
+    started: float
+    feedback: str | None
+    stop_reason: str
+    generator_calls: int
     corpus: CorpusIdentity
     index_version: str
     question: str
